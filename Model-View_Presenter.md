@@ -16,6 +16,18 @@ Welcome to the brewBottle wiki!
 i.e. coffee beans, supplies
 * available on any page of the app
 
-### 4. Cart (5 days)
-* users can add to cart
-* users can remove from cart
+### 4. Cart/CRUD (5 days) 
+* users can add(create) to cart
+* users can remove(update) from cart
+
+### 5. Store Locator (5 Days)
+* users can locate a store by country, city, and zip code
+* interactive map
+
+### 6. Hosting on Heroku
+* styling
+* navigation 
+
+### 7. Blog 
+* bloggers can add blogs 
+* users can subscribe to the blog
