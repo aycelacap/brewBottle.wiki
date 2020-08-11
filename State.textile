@@ -31,6 +31,16 @@
             productId: 1,
             quantity: 2,
             },
+        ui: {
+            loading: true/false
+            },
+       errors: {
+          login: [“Incorrect username/password”]
+               },
+       session: {
+          session: { currentUserId: 1 }
+               }
+
         
         }
     }
