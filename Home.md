@@ -14,6 +14,7 @@ Welcome to the brewBottle wiki!
 ### 3. Search Engine (6 days)
 * find items by category 
 i.e. coffee beans, supplies
+*available on any page of the app
 
 ### 4. Cart (5 days)
 * users can add to cart
