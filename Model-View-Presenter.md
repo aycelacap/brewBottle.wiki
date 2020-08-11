@@ -28,6 +28,6 @@ i.e. coffee beans, supplies
 * styling
 * navigation 
 
-### 7. Blog 
+### 7. Blog (Bonus Feature)
 * bloggers can add blogs 
 * users can subscribe to the blog
