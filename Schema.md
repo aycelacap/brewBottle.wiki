@@ -1,4 +1,4 @@
-# Users 
+# `users` 
 | **Column Name**   | **Data Type** | **Details**.              |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -13,8 +13,8 @@
 * a user has many items
 
  
-# Items
-| **column name** | **data type** | **details**                    |
+# `items`
+| **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `category_id`   | integer       | not null, indexed, foreign key |
@@ -27,8 +27,8 @@
 * an item has many buyers (users)
 * many items can belong to one buyer
 
-# Cart
-| **column name** | **data type** | **details**                    |
+# `cart`
+| **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign key |
@@ -37,9 +37,11 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-# Cart_items
-## `cart_items`
-| **column name** | **data type** | **details**                    |
+* a cart belongs to one buyer (user)
+* product_id, a cart can have many items
+
+# `cart_items`
+| **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `item_id`       | integer       | not null, indexed, foreign key |
@@ -48,8 +50,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-
-* a cart belongs to one buyer (user)
+* product_id, a cart has many items
+* cart_id, belongs to a user
 
 
 ## `category`
