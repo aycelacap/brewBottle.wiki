@@ -19,7 +19,7 @@
 | `id`            | integer       | not null, primary key          |
 | `category_id`   | integer       | not null, indexed, foreign key |
 | `item_name`     | string        | not null                       |
-| `description`   | string        | not null                       |
+| `description`   | text.         | not null                       |
 | `price`         | float         | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
