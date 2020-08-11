@@ -1,17 +1,20 @@
 Welcome to the brewBottle wiki!
 # MVPS for brewBottle ☕️
 
-### 1. User Auth (2-3 Days)
+### 1. User Auth (4 Days)
 * login
 * logout
 * signup
+* demo_user 
 
-### 2. Search Engine
-* find items by category 
-i.e. coffee, supplies
-
-### 3. Item Listings
+### 2. Item Listings (5 days)
 * an index of items that are sold through the website
-* the show page would have a title, desription, 
+* the show page would have a title, description about the product
 
-### 4. Cart
+### 3. Search Engine (6 days)
+* find items by category 
+i.e. coffee beans, supplies
+
+### 4. Cart (5 days)
+* users can add to cart
+* users can remove from cart
