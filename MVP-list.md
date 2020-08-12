@@ -1,5 +1,5 @@
 Welcome to the MVPs list for brewBottle!
-Blue Bottle Coffee Company is an e-commerce site that sells coffee beans and coffee products alike. It allows users to make purchases, find a store, and subscribe to blogs.
+Blue Bottle Coffee Company is an e-commerce site that sells coffee beans and coffee products alike. It allows users to make purchases, find a store, and subscribe to their blog.
 
 # MVPS for brewBottle ☕️
 
