@@ -1,3 +1,5 @@
+### Postgres Database Schema
+
 # `users` 
 | **Column Name**   | **Data Type** | **Details**.              |
 |-------------------|---------------|---------------------------|
@@ -9,8 +11,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-* a user has one cart
-* a user has many items
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on 'session_token, unique: true'
 
  
 # `items`
@@ -23,9 +26,8 @@
 | `price`         | float         | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
-* an item belongs to a buyer (user)
-* an item has many buyers (users)
-* many items can belong to one buyer
+
+* category_id references 'category', index
 
 # `cart`
 | **Column Name** | **Data Type** | **Details**                    |
@@ -37,8 +39,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* a cart belongs to one buyer (user)
-* product_id, a cart can have many items
+* user_id may be null to allow logged-out users to still add items to a cart
 
 # `cart_items`
 | **Column Name** | **Data Type** | **Details**                    |
@@ -50,9 +51,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* product_id, a cart has many items
-* cart_id, belongs to a user
-
+* item_id references items
 
 ## `category`
 | **column name** | **data type** | **details**                    |
@@ -60,3 +59,5 @@
 | `id`            | integer       | not null, primary key          |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+* coffee, brewing supplies
