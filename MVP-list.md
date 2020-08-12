@@ -1,26 +1,25 @@
-Welcome to the MVPs list for brewBottle!
-Blue Bottle Coffee Company is an e-commerce site that sells coffee beans and coffee products alike. It allows users to make purchases, find a store, and subscribe to their blog.
+Welcome to the MVPs list for brewBottle, a clone of Blue Bottle Coffee Company!
+brewBottle is an e-commerce site that sells coffee beans and coffee products alike. It allows users to make purchases, find a store, and subscribe to brewBottle's blog.
 
-# MVPS for brewBottle ☕️
+# MVPS for brewBottle ☕️ (~10 days)
 
 ### 1. User Auth (4 Days)
-* login
-* logout
-* signup
-* demo_user 
+* users are able to sign up, login, logout
+* demo login for user without an account
+* logged in users add to cart and purchase
 
-### 2. Hosting on Heroku
+### 2. Hosting on Heroku (? days)
 * styling
-* navigation
+* bug-free navigation
 
-### 3. Production README
+### 3. Production README (0.5 days)
 * general overview of the production
 * need-to-know info
 
 
 ### 4. Item Listings (5 days)
-* an index of items that are sold through the website
-* the show page would have a title, description about the product
+* users can view the products 
+* the show page for each product would have a title, description about the product
 
 ### 5. Search Engine (6 days)
 * find items by category 
