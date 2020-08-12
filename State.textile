@@ -33,12 +33,14 @@
         cartItems: {
             1: { 
             cartId: 1,
+            categoryId: 5,
             userId: 1,
             itemId: 1,
             quantity: 2,
             },
             75: {
              cartId: 452,
+             categoryId: 5,
              userId: 2,
              itemId: 2,
              quantity: 1 
