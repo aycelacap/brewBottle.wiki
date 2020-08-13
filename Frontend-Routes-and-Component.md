@@ -1,5 +1,5 @@
 Our components are organized as follows:
-⋅⋅* `Root`
+* `Root`
 ⋅⋅⋅* `App`
 ⋅⋅⋅⋅* `Navbar`
 ⋅⋅⋅⋅* (main component goes here)
