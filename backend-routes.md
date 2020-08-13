@@ -6,7 +6,7 @@
 * `GET /api/users/:id` - returns user information and cart_items
 * `POST /api/users` - sign up
 
-`session`
+### `session`
 * `POST /api/users` - log in
 * `DELETE /api/session` - log out
 
