@@ -2,7 +2,7 @@
 * `GET/` `StaticPagesController#root`
 
 ### API Endpoints
-`**users**`
+**users**
 * `GET /api/users/:id` - returns user information and cart_items
 * `POST /api/users` - sign up
 
