@@ -17,7 +17,7 @@ The following routes, defined in `App`, will render components `NavBar` and `Foo
   * `ItemsIndex`
 * `/store/category/:id`
   * `ItemShow`
-* `/CartItemsShow/user`
+* `/store/cart/:cartId`
   * `CartItems`
 * `/checkout/user`
   * `CheckoutForm`
