@@ -1,6 +1,6 @@
 ### Postgres Database Schema
 
-# `users` 
+## `users` 
 | **Column Name**   | **Data Type** | **Details**.              |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
  
-# `items`
+## `items`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -29,7 +29,7 @@
 
 * category_id references 'category', index
 
-# `cart`
+## `cart`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -41,7 +41,7 @@
 
 * user_id may be null to allow logged-out users to still add items to a cart
 
-# `cart_items`
+## `cart_items`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
