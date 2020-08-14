@@ -9,15 +9,15 @@ The following routes, defined in `App`, will render components `NavBar` and `Foo
 
 * `/`
   * `Splash`
-* `/login/:id`
+* `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/store/category`
   * `ItemsIndex`
-* `/store/item_name/:id`
+* `/store/category/:id`
   * `ItemShow`
-* `/CartItemsShow/user/:id`
+* `/CartItemsShow/user`
   * `CartItems`
-* `/checkout`
+* `/checkout/user`
   * `CheckoutForm`
