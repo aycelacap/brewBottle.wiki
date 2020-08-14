@@ -1,61 +1,82 @@
 ```javascript...
 
 {
-	entities: {
+    entities: {
         users: {
-        3: {
-            id: 3,
-            username: 'michelligan',
-            email: 'michelle@michelle.com'
+            3: {
+                id: 3,
+                    username: 'michelligan',
+                        email: 'michelle@michelle.com'
+            }
+            4: {
+                id: 4,
+                    username: 'alby',
+                        email: 'alby@alby.com'
+            }
+            5: {
+                id: 5,
+                    username: 'shonelle',
+                        email: 'shonelle@shonail.com'
             }
         },
-       carts: {
-        452: {
-        userId: 11,
-        status: "pending",
-        createdAt: "2019-04-10T04:16:46+12:20",
-        updatedAt: "2019-04-14T05:19:52+09:36"
-      },
-        286: {
-        userId: 11,
-        status: "purchased",
-        createdAt: "2019-02-03T04:05:06+00:00",
-        updatedAt: "2019-02-03T05:02:36+00:01" 
-      }
-    }
-        items: {
-            1: { 
-            id: 1, 
-            category: ‘coffee’,
+        carts: {
+            452: {
+                userId: 11,
+                    status: "pending",
+                        createdAt: "2019-04-10T04:16:46+12:20",
+                            updatedAt: "2019-04-14T05:19:52+09:36"
             },
-        
+            286: {
+                userId: 13,
+                    status: "purchased",
+                        createdAt: "2019-02-03T04:05:06+00:00",
+                            updatedAt: "2019-02-03T05:02:36+00:01"
+            }
+            290: {
+                userId: 1,
+                    status: "purchased",
+                        createdAt: "2019-02-03T04:05:06+00:00",
+                            updatedAt: "2019-02-03T05:02:36+00:01"
+            }
+        }
+        items: {
+            1: {
+                id: 1,
+                    category: ‘coffee’,
+            },
+
         },
         cartItems: {
-            1: { 
-            cartId: 1,
-            categoryId: 5,
-            userId: 1,
-            itemId: 1,
-            quantity: 2,
+            1: {
+                cartId: 1,
+                    categoryId: 5,
+                        userId: 1,
+                            itemId: 1,
+                                quantity: 2,
             },
             75: {
-             cartId: 452,
-             categoryId: 5,
-             userId: 2,
-             itemId: 2,
-             quantity: 1 
-      },
-        ui: {
-            loading: true/false
+                cartId: 452,
+                    categoryId: 5,
+                        userId: 2,
+                            itemId: 2,
+                                quantity: 1
             },
-       errors: {
-          login: [“Incorrect username/password”]
-               },
-       session: {
-          session: { currentUserId: 1 }
-               }
-
-        
+            20: {
+                cartId: 451,
+                    categoryId: 5,
+                        userId: 2,
+                            itemId: 2,
+                                quantity: 1
+            },
+            ui: {
+                loading: true / false
+            },
+            errors: {
+                login: [“Incorrect username / password”]
+            },
+            session: {
+                session: { currentUserId: 1 }
+            }
         }
     }
 }
