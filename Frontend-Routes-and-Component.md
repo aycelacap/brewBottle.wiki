@@ -8,15 +8,16 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components `NavBar` and `Footer`.
 
 * `/`
-  * Splash
-* `/login`
-  * SessionForm
-* `signup`
-  * SessionForm
+  * `Splash`
+* `/login/:id`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/store/category`
-  * ItemsIndex
-* `/store/item_name`
-  * ItemShow
+  * `ItemsIndex`
+* `/store/item_name/:id`
+  * `ItemShow`
+* `/CartItemsShow/user/:id`
+  * `CartItems`
 * `/checkout`
-  * CheckoutForm
-  * CartItemsShow
+  * `CheckoutForm`
