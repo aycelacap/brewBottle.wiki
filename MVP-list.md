@@ -3,35 +3,37 @@ brewBottle is an e-commerce site that sells coffee beans and coffee products ali
 
 # MVPS for brewBottle ☕️ (~10 days total)
 
-### 1. Item Listings (3 days)
+### 1. User Auth (2 Days)
+* users are able to sign up, login, logout
+* demo login for user without an account
+* logged in users add to cart and purchase, cannot purchase if not logged in
+
+### 2. Item Listings (3 days)
 * users can view the products 
 * the show page for each product would have a title, description about the product
+*the can also add to cart from this page
 
-### 2. Cart/CRUD (4 days) 
-* users can add(create) to cart
-* users can remove(update) from cart
-
-### 3. Subscriptions (1 day)
-* users can get newsletters emailed
-* users notified of new blogs
+### 3. Cart/CRUD (4 days) 
+* users can add to cart
+* users can remove from cart
+* every logged in user has a cart with zero items
 
 ### 4. Search Engine (1 days)
 * find items by category 
 i.e. coffee beans, supplies
 * available on any page of the app
 
-### 5. User Auth (2 Days)
-* users are able to sign up, login, logout
-* demo login for user without an account
-* logged in users add to cart and purchase
-
-### 6. Hosting on Heroku (? days)
+### 5. Hosting on Heroku (0.5 days)
 * styling
 * bug-free navigation
 
-### 7. Production README (0.5 days)
+### 6. Production README (0.5 days)
 * general overview of the production
 * need-to-know info
+
+### 7. Subscriptions (Bonus Feature)
+* users can get newsletters emailed
+* users notified of new blogs
 
 ### 8. Store Locator (Bonus Feature)
 * users can locate a store by country, city, and zip code
