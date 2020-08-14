@@ -27,19 +27,18 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* category_id references 'category', index
+* `category_id` references `categories`
 
 ## `cart`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign key |
-| `item_id`       | integer       | not null, indexed, foreign key |
 | `checked_out`   | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* user_id may be null to allow logged-out users to still add items to a cart
+* `user_id` references `users`
 
 ## `cart_items`
 | **Column Name** | **Data Type** | **Details**                    |
@@ -51,7 +50,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* item_id references items
+* `item_id` references `items`
+* `cart_id` references `carts`
 
 ## `categories`
 | **column name** | **data type** | **details**                    |
@@ -60,5 +60,3 @@
 | `name`          | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
-
-* coffee, brewing supplies
