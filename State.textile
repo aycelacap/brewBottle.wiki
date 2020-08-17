@@ -1,4 +1,4 @@
-```javascript...
+```javascript
 
 {
     entities: {
@@ -73,11 +73,12 @@
             },
             errors: {
                 login: [“Incorrect username / password”]
-            },
-            session: {
-                session: { currentUserId: 1 }
+            }, 
+            session: 
+                currentUserId: 1 
             }
         }
     }
 }
+
 ```
