@@ -13,12 +13,13 @@
 ### `items`
 * `GET /api/items/:id` - returns all items (ie render coffee & non-coffee items), filtered by id
 
-### `category`
-* `GET /api/category` - returns specified category (filtered by data/params)
+### `categories`
+* `GET /api/categories` - returns specified category (filtered by data/params)
 
-### `cart_items (CRUD)`
-* `POST /api/cart_items/:user_id/items` - add an item to the cart
-* `DELETE /api/cart_items/:user_id/items` - remove an item to the cart
-
+### `carts`
+* `GET /api/carts/:id` - returning a users cart
+* `POST /api/carts/:cart_id/items/` - add an item to the cart
+* `DELETE /api/carts/:cart_id/items/:id` - remove an item to the cart
+* `PATCH /api/carts/:cart_id/items/:id` - update an item in user's cart
 
 
