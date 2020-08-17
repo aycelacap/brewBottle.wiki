@@ -27,13 +27,15 @@ i.e. coffee beans, supplies
 * styling
 * bug-free navigation
 
-### 6. Production README (0.5 days)
+### 6. Subscriptions 
+* users subscribe to coffees each month
+* users can subscribe for coffee supplies
+* can be renewed 
+* can be cancelled
+
+### 7. Production README (0.5 days)
 * general overview of the production
 * need-to-know info
-
-### 7. Subscriptions (Bonus Feature)
-* users can get newsletters emailed
-* users notified of new blogs
 
 ### 8. Store Locator (Bonus Feature)
 * users can locate a store by country, city, and zip code
