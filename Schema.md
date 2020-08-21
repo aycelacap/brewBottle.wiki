@@ -26,6 +26,7 @@
 | `category_id`   | integer       | not null, indexed, foreign key |
 | `name`          | string        | not null                       |
 | `description`   | text          | not null                       |
+| `item_type`     | string        | not null                       |
 | `price`         | float         | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
