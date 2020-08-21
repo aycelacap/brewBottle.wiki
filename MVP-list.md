@@ -3,7 +3,7 @@ brewBottle is an e-commerce site that sells coffee beans and coffee products ali
 
 # MVPS for brewBottle ☕️ (~10 days total)
 
-### 1. User Auth (2 Days)
+### 1. User Auth (4 Days)
 * users are able to sign up, login, logout
 * demo login for user without an account
 * logged in users add to cart and purchase, cannot purchase if not logged in
