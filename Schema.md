@@ -19,7 +19,7 @@
 * index on `session_token, unique: true`
 
  
-## `items`
+## `products`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -48,13 +48,13 @@
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `item_id`       | integer       | not null, indexed, foreign key |
+| `product_id`    | integer       | not null, indexed, foreign key |
 | `cart_id`       | integer       | not null, indexed, foreign key |
 | `quantity`      | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* `item_id` references `items`
+* `product_id` references `items`
 * `cart_id` references `carts`
 
 ## `categories`
